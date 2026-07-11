@@ -1,0 +1,617 @@
+{
+  "categorias": [
+    {
+      "id": 1,
+      "nombre": "Entradas",
+      "slug": "entradas",
+      "descripcion": "Para abrir el apetito",
+      "orden": 1,
+      "activo": true
+    },
+    {
+      "id": 2,
+      "nombre": "Curries",
+      "slug": "curries",
+      "descripcion": "Platos tradicionales en salsa",
+      "orden": 2,
+      "activo": true
+    },
+    {
+      "id": 3,
+      "nombre": "Tandoori",
+      "slug": "tandoori",
+      "descripcion": "Coccion en horno de barro",
+      "orden": 3,
+      "activo": true
+    },
+    {
+      "id": 4,
+      "nombre": "Biryani",
+      "slug": "biryani",
+      "descripcion": "Arroz especiado con carne o verduras",
+      "orden": 4,
+      "activo": true
+    },
+    {
+      "id": 5,
+      "nombre": "Acompañamientos",
+      "slug": "acompanamientos",
+      "descripcion": "Pan, arroz y mas",
+      "orden": 5,
+      "activo": true
+    },
+    {
+      "id": 6,
+      "nombre": "Bebidas",
+      "slug": "bebidas",
+      "descripcion": "Refrescantes y tradicionales",
+      "orden": 6,
+      "activo": true
+    },
+    {
+      "id": 7,
+      "nombre": "Postres",
+      "slug": "postres",
+      "descripcion": "Dulces tipicos",
+      "orden": 7,
+      "activo": true
+    }
+  ],
+  "platillos": [
+    {
+      "id": 1,
+      "categoria_id": 1,
+      "nombre": "Samosa de Verduras",
+      "descripcion": "Empanada triangular rellena de papa y arvejas con especias",
+      "precio": 4.5,
+      "tags": [
+        "Vegano",
+        "100% Halal"
+      ],
+      "activo": true,
+      "imagen_url": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=400&h=300&fit=crop",
+      "modificador_ids": [
+        1
+      ]
+    },
+    {
+      "id": 2,
+      "categoria_id": 1,
+      "nombre": "Pakora de Cebolla",
+      "descripcion": "Fritura de cebolla en garbanzo con especias",
+      "precio": 4,
+      "tags": [
+        "Vegano",
+        "100% Halal"
+      ],
+      "activo": true,
+      "imagen_url": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=400&h=300&fit=crop",
+      "modificador_ids": [
+        1
+      ]
+    },
+    {
+      "id": 3,
+      "categoria_id": 1,
+      "nombre": "Chicken Tikka",
+      "descripcion": "Pechuga marinada en yogurt y especias, asada al tandoor",
+      "precio": 7.5,
+      "tags": [
+        "100% Halal"
+      ],
+      "activo": true,
+      "imagen_url": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=400&h=300&fit=crop",
+      "modificador_ids": [
+        1
+      ]
+    },
+    {
+      "id": 4,
+      "categoria_id": 1,
+      "nombre": "Roll de Kebab",
+      "descripcion": "Rollo de pan naan relleno de kebab de res con chutney",
+      "precio": 6,
+      "tags": [
+        "100% Halal"
+      ],
+      "activo": true,
+      "imagen_url": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=400&h=300&fit=crop",
+      "modificador_ids": [
+        1
+      ]
+    },
+    {
+      "id": 5,
+      "categoria_id": 2,
+      "nombre": "Butter Chicken",
+      "descripcion": "Pollo en cremosa salsa de tomate con mantequilla y especias",
+      "precio": 12,
+      "tags": [
+        "100% Halal"
+      ],
+      "activo": true,
+      "imagen_url": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=400&h=300&fit=crop",
+      "modificador_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 6,
+      "categoria_id": 2,
+      "nombre": "Chicken Karahi",
+      "descripcion": "Pollo salteado con tomate, jengibre y cilantro en wok",
+      "precio": 11.5,
+      "tags": [
+        "100% Halal"
+      ],
+      "activo": true,
+      "imagen_url": "https://images.unsplash.com/photo-1505253758473-96b7015fcd40?w=400&h=300&fit=crop",
+      "modificador_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 7,
+      "categoria_id": 2,
+      "nombre": "Dal Makhani",
+      "descripcion": "Lentejas negras cocidas a fuego lento con crema",
+      "precio": 9,
+      "tags": [
+        "Vegano",
+        "100% Halal"
+      ],
+      "activo": true,
+      "imagen_url": "https://images.unsplash.com/photo-1666786768324-0dd73a8f22ef?w=400&h=300&fit=crop",
+      "modificador_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 8,
+      "categoria_id": 2,
+      "nombre": "Palak Paneer",
+      "descripcion": "Queso fresco en salsa de espinacas con especias",
+      "precio": 10,
+      "tags": [
+        "Vegano",
+        "100% Halal"
+      ],
+      "activo": true,
+      "imagen_url": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=400&h=300&fit=crop",
+      "modificador_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 9,
+      "categoria_id": 2,
+      "nombre": "Beef Nihari",
+      "descripcion": "Estofado de res cocido lentamente con especias aromaticas",
+      "precio": 13,
+      "tags": [
+        "100% Halal"
+      ],
+      "activo": true,
+      "imagen_url": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=300&fit=crop",
+      "modificador_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 10,
+      "categoria_id": 3,
+      "nombre": "Tandoori Chicken",
+      "descripcion": "Pollo entero marinado en yogurt y especias, horneado al carbon",
+      "precio": 14,
+      "tags": [
+        "100% Halal"
+      ],
+      "activo": true,
+      "imagen_url": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=400&h=300&fit=crop",
+      "modificador_ids": [
+        1
+      ]
+    },
+    {
+      "id": 11,
+      "categoria_id": 3,
+      "nombre": "Seekh Kebab",
+      "descripcion": "Brochetas de carne molida especiada asadas al tandoor",
+      "precio": 10,
+      "tags": [
+        "100% Halal"
+      ],
+      "activo": true,
+      "imagen_url": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=400&h=300&fit=crop",
+      "modificador_ids": [
+        1
+      ]
+    },
+    {
+      "id": 12,
+      "categoria_id": 3,
+      "nombre": "Fish Amritsari",
+      "descripcion": "Filete de pescado marinado con especias y frito",
+      "precio": 11,
+      "tags": [
+        "100% Halal"
+      ],
+      "activo": true,
+      "imagen_url": "https://images.unsplash.com/photo-1626132647523-66f5bf380027?w=400&h=300&fit=crop",
+      "modificador_ids": [
+        1
+      ]
+    },
+    {
+      "id": 13,
+      "categoria_id": 4,
+      "nombre": "Chicken Biryani",
+      "descripcion": "Arroz basmati con pollo marinado, especias y azafran",
+      "precio": 11,
+      "tags": [
+        "100% Halal"
+      ],
+      "activo": true,
+      "imagen_url": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=400&h=300&fit=crop",
+      "modificador_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 14,
+      "categoria_id": 4,
+      "nombre": "Beef Biryani",
+      "descripcion": "Arroz basmati con carne de res y especias tradicionales",
+      "precio": 12,
+      "tags": [
+        "100% Halal"
+      ],
+      "activo": true,
+      "imagen_url": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=400&h=300&fit=crop",
+      "modificador_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 15,
+      "categoria_id": 4,
+      "nombre": "Veg Biryani",
+      "descripcion": "Arroz basmati con verduras mixtas y especias",
+      "precio": 9.5,
+      "tags": [
+        "Vegano",
+        "100% Halal"
+      ],
+      "activo": true,
+      "imagen_url": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=400&h=300&fit=crop",
+      "modificador_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 16,
+      "categoria_id": 5,
+      "nombre": "Naan de Mantequilla",
+      "descripcion": "Pan plano horneado al tandoor untado con mantequilla",
+      "precio": 2.5,
+      "tags": [
+        "Vegano",
+        "100% Halal"
+      ],
+      "activo": true,
+      "imagen_url": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=400&h=300&fit=crop",
+      "modificador_ids": []
+    },
+    {
+      "id": 17,
+      "categoria_id": 5,
+      "nombre": "Naan de Ajo",
+      "descripcion": "Pan plano con ajo y cilantro fresco",
+      "precio": 3,
+      "tags": [
+        "Vegano",
+        "100% Halal"
+      ],
+      "activo": true,
+      "imagen_url": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=400&h=300&fit=crop",
+      "modificador_ids": []
+    },
+    {
+      "id": 18,
+      "categoria_id": 5,
+      "nombre": "Roti",
+      "descripcion": "Pan integral delgado horneado al tandoor",
+      "precio": 1.5,
+      "tags": [
+        "Vegano",
+        "100% Halal"
+      ],
+      "activo": true,
+      "imagen_url": "https://images.unsplash.com/photo-1505253758473-96b7015fcd40?w=400&h=300&fit=crop",
+      "modificador_ids": []
+    },
+    {
+      "id": 19,
+      "categoria_id": 5,
+      "nombre": "Arroz Basmati",
+      "descripcion": "Arroz de grano largo aromático",
+      "precio": 2,
+      "tags": [
+        "Vegano",
+        "100% Halal"
+      ],
+      "activo": true,
+      "imagen_url": "https://images.unsplash.com/photo-1666786768324-0dd73a8f22ef?w=400&h=300&fit=crop",
+      "modificador_ids": []
+    },
+    {
+      "id": 20,
+      "categoria_id": 6,
+      "nombre": "Mango Lassi",
+      "descripcion": "Bebida cremosa de yogurt con mango",
+      "precio": 3.5,
+      "tags": [
+        "Vegano",
+        "100% Halal"
+      ],
+      "activo": true,
+      "imagen_url": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=400&h=300&fit=crop",
+      "modificador_ids": []
+    },
+    {
+      "id": 21,
+      "categoria_id": 6,
+      "nombre": "Chai Masala",
+      "descripcion": "Te negro con especias, leche y azucar",
+      "precio": 2.5,
+      "tags": [
+        "Vegano",
+        "100% Halal"
+      ],
+      "activo": true,
+      "imagen_url": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=300&fit=crop",
+      "modificador_ids": []
+    },
+    {
+      "id": 22,
+      "categoria_id": 6,
+      "nombre": "Agua de Coco",
+      "descripcion": "Agua natural de coco fresco",
+      "precio": 2,
+      "tags": [
+        "Vegano",
+        "100% Halal"
+      ],
+      "activo": true,
+      "imagen_url": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=400&h=300&fit=crop",
+      "modificador_ids": []
+    },
+    {
+      "id": 23,
+      "categoria_id": 6,
+      "nombre": "Soda Pakistana",
+      "descripcion": "Refresco de tamarindo con especias",
+      "precio": 2,
+      "tags": [
+        "Vegano",
+        "100% Halal"
+      ],
+      "activo": true,
+      "imagen_url": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=400&h=300&fit=crop",
+      "modificador_ids": []
+    },
+    {
+      "id": 24,
+      "categoria_id": 7,
+      "nombre": "Gulab Jamun",
+      "descripcion": "Bolitas de leche fritas en almibar de rosas",
+      "precio": 4,
+      "tags": [
+        "Vegano",
+        "100% Halal"
+      ],
+      "activo": true,
+      "imagen_url": "https://images.unsplash.com/photo-1626132647523-66f5bf380027?w=400&h=300&fit=crop",
+      "modificador_ids": []
+    },
+    {
+      "id": 25,
+      "categoria_id": 7,
+      "nombre": "Kheer",
+      "descripcion": "Arroz con leche cremoso con cardamomo y pistachos",
+      "precio": 4.5,
+      "tags": [
+        "100% Halal"
+      ],
+      "activo": true,
+      "imagen_url": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=400&h=300&fit=crop",
+      "modificador_ids": []
+    },
+    {
+      "id": 26,
+      "categoria_id": 7,
+      "nombre": "Jalebi",
+      "descripcion": "Fritura en espiral bañada en almibar de azafran",
+      "precio": 3.5,
+      "tags": [
+        "Vegano",
+        "100% Halal"
+      ],
+      "activo": true,
+      "imagen_url": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=400&h=300&fit=crop",
+      "modificador_ids": []
+    }
+  ],
+  "modificadores": [
+    {
+      "id": 1,
+      "nombre": "Nivel de Picante",
+      "tipo": "picante",
+      "obligatorio": true,
+      "opciones": [
+        {
+          "id": 1,
+          "nombre": "Suave",
+          "precio_extra": 0
+        },
+        {
+          "id": 2,
+          "nombre": "Medio",
+          "precio_extra": 0
+        },
+        {
+          "id": 3,
+          "nombre": "Picante",
+          "precio_extra": 0
+        },
+        {
+          "id": 4,
+          "nombre": "Vindaloo",
+          "precio_extra": 1.5
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "nombre": "Acompanamiento",
+      "tipo": "acompanamiento",
+      "obligatorio": false,
+      "opciones": [
+        {
+          "id": 5,
+          "nombre": "Naan de mantequilla",
+          "precio_extra": 2.5
+        },
+        {
+          "id": 6,
+          "nombre": "Naan de ajo",
+          "precio_extra": 3
+        },
+        {
+          "id": 7,
+          "nombre": "Arroz basmati",
+          "precio_extra": 2
+        },
+        {
+          "id": 8,
+          "nombre": "Arroz jeera",
+          "precio_extra": 2.5
+        }
+      ]
+    }
+  ],
+  "configuracion": {
+    "colores": {
+      "primario": "#005d30",
+      "secundario": "#a68844",
+      "fondo": "#1a1a1a",
+      "texto": "#1a1a1a"
+    },
+    "logos": {
+      "header": "/images/logos/color.svg",
+      "footer": "/images/logos/multi-color.svg",
+      "favicon": "/images/logos/color.svg"
+    },
+    "redes": {
+      "facebook": {
+        "url": "https://facebook.com/palilo",
+        "activo": true
+      },
+      "instagram": {
+        "url": "https://instagram.com/palilo",
+        "activo": true
+      },
+      "twitter": {
+        "url": "https://twitter.com/palilo",
+        "activo": false
+      },
+      "tiktok": {
+        "url": "https://tiktok.com/@palilo",
+        "activo": true
+      }
+    },
+    "horarios": {
+      "lunes": "11:00 — 22:00",
+      "martes": "11:00 — 22:00",
+      "miercoles": "11:00 — 22:00",
+      "jueves": "11:00 — 22:00",
+      "viernes": "11:00 — 22:00",
+      "sabado": "11:00 — 22:00",
+      "domingo": "12:00 — 20:00"
+    },
+    "direccion": "Colonia Escalón, Calle El Mirador #25, San Salvador",
+    "ubicacion": {
+      "lat": 13.6929,
+      "lng": -89.2182,
+      "googleMapsUrl": "https://maps.google.com/?q=13.6929,-89.2182"
+    }
+  },
+  "pedidos": [
+    {
+      "id": 1,
+      "cliente": "Carlos Martínez",
+      "items": "Butter Chicken x2, Naan de ajo x1",
+      "total": 27,
+      "estado": "pendiente",
+      "direccion": "Colonia Escalón, Calle 1 #25",
+      "driver_id": null,
+      "created_at": "2026-07-10 12:30"
+    },
+    {
+      "id": 2,
+      "cliente": "Ana López",
+      "items": "Chicken Biryani x1, Arroz basmati x1",
+      "total": 13,
+      "estado": "cocina",
+      "direccion": "Merliot, Residencial Las Palmas",
+      "driver_id": null,
+      "created_at": "2026-07-10 12:15"
+    },
+    {
+      "id": 3,
+      "cliente": "Pedro García",
+      "items": "Beef Nihari x1, Naan mantequilla x2",
+      "total": 18,
+      "estado": "listo",
+      "direccion": "San Benito, Condominio A",
+      "driver_id": 1,
+      "created_at": "2026-07-10 11:50"
+    },
+    {
+      "id": 4,
+      "cliente": "María Hernández",
+      "items": "Tandoori Chicken x1, Mango Lassi x1",
+      "total": 17.5,
+      "estado": "camino",
+      "direccion": "Santa Elena, Calle 3",
+      "driver_id": 1,
+      "created_at": "2026-07-10 11:20"
+    },
+    {
+      "id": 5,
+      "cliente": "José Rodríguez",
+      "items": "Dal Makhani x1, Roti x3",
+      "total": 13.5,
+      "estado": "entregado",
+      "direccion": "Zona Rosa, Edificio B",
+      "driver_id": 2,
+      "created_at": "2026-07-10 10:00"
+    }
+  ],
+  "galeria": [
+    "https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=600&q=80",
+    "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&q=80",
+    "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=600&q=80",
+    "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=600&q=80",
+    "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=600&q=80",
+    "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80"
+  ]
+}
